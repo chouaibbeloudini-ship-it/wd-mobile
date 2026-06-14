@@ -1,0 +1,59 @@
+# Dépendances Node.js (Backend, Web, Mobile)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store
+
+# Fichiers de build
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+
+# Variables d'environnement
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Fichiers de logs
+logs/
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Éditeurs et IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Outils IA / Agents / Locaux
+.kiro/
+.qoder/
+.gemini/
+
+# Tests et Couverture
+coverage/
+.nyc_output/
+
+# Spécifique Mobile (si React Native, Expo, etc.)
+.expo/
+android/app/build/
+ios/build/
+ios/Pods/
